@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Research Assistant at the <a href='https://www.hcde.washington.edu/'>University of Washington</a>
+subtitle: PhD Candidate in Human Centered Design & Engineering at the <a href='https://www.hcde.washington.edu/'>University of Washington</a> · Qualitative UX Researcher
 
 profile:
   align: right
@@ -22,7 +22,7 @@ Hi! I'm a PhD candidate in <b>Human Centered Design and Engineering</b> (HCDE) a
 
 My dissertation explores how tabletop role-playing game (TTRPG) programs in public libraries can support youth emotion regulation and SEL. I'm working with librarians, youth, and SEL and emotion regulation experts, and have partnered with [foundry10](https://www.foundry10.org/) and [KidsTeam](https://www.kidsteam.ischool.uw.edu/) to understand how play can help youth work through difficult emotions. <b>I'm graduating in June 2027 and am currently exploring research roles for after graduation.</b>
 
-Outside academia, I spent a little over a year as a Qualitative Research Assistant at the <b>Nielsen Norman Group</b> (NN/g). There I worked on multiple projects, including: understanding how UX practitioners leverage AI in their work, co-developing a framework for evaluating how AI customer service chatbots behave and how users perceive these interactions, and running a diary study on how households share smart home devices. The findings from these projects were presented in practitioner-facing articles I authored with my collaborators.
+Outside academia, I spent a little over a year as a Qualitative Research Assistant at the <b>Nielsen Norman Group</b> (NN/g). There I worked on multiple projects, including: understanding how UX practitioners leverage AI in their work, co-developing a framework for evaluating how AI customer service chatbots behave and how users perceive these interactions, and running a diary study on how households share smart home devices. The findings from these projects were presented in [practitioner-facing articles](https://www.nngroup.com/articles/author/georgia-kenderova/) I authored with my collaborators.
 
 I also care about making health technology safer and fairer. One of my recent projects examined how the overturn of Roe v. Wade changed people's perceptions of period tracking and data privacy. Before that, I worked with the Seattle Public Library on [how libraries can better support teen mental health](https://blog.spl.org/2025/09/26/nourishing-minds-toolkit-equips-libraries-to-support-teen-mental-health/).
 
