@@ -99,7 +99,7 @@ See full <a href="https://gkenderova.github.io/assets/pdf/Design_Proposal.pdf" t
             <div class="caption">Georgia Kenderova</div>
         </div>
         <div class="col-sm-2 mt-3 mt-md-0">
-            <div class="caption"><a href="https://www.melindal.com/" target="_blank">Melinda Lam</a></div>
+            <div class="caption">Melinda Lam</div>
         </div>
         <div class="col-sm-2 mt-3 mt-md-0">
             <div class="caption"><a href="https://www.natashapaulstephen.com/" target="_blank">Natasha Paul Stephen</a></div>
