@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Research Assistant at the <a href='https://www.hcde.washington.edu/'>University of Washngton</a>
+subtitle: Ph.D. Research Assistant at the <a href='https://www.hcde.washington.edu/'>University of Washington</a>
 
 profile:
   align: right
@@ -13,7 +13,7 @@ profile:
     <p> 📧 gak98 [at] uw [dot] edu </p>
     <p> 🌎 Seattle, WA</p>
 
-news: true # includes a list of news items
+news: false # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---

@@ -10,7 +10,7 @@ category: class
 This is a quarter-long usability study project for HCDE517: Usability Studies, completed in Winter 2022.
 
 <h3>About the Project</h3>
-Our team of four executed a usability study of the library website of the University of Washiington (UW), specifically, examining the flow of reserving a study room. We conducted this study with students at UW's Seattle campus, the intended users of the room-reserving system. 
+Our team of four executed a usability study of the library website of the University of Washington (UW), specifically, examining the flow of reserving a study room. We conducted this study with students at UW's Seattle campus, the intended users of the room-reserving system. 
 
 <h5>Objective</h5>
 The goal of this study was to better understand whether there are any obstacles to completing some of the main tasks associated with the UW Library website (e.g., finding information about all the UW libraries and scheduling & canceling study spaces). While we focused primarily on the overall flow of reserving a study room and tasks associated with achieving this goal, we wanted to understand some of the more general pain points of users.
