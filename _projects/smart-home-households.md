@@ -1,7 +1,7 @@
 ---
 layout: page
 title: How households navigate sharing smart home devices
-description: A diary study of how households share control of smart devices, and where single-owner design assumptions break down.
+description: A diary study of how households share control of smart devices, and where current design assumptions break down.
 img: assets/img/smart-home.jpg
 category: work
 related_publications: false
