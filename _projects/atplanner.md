@@ -1,6 +1,6 @@
 ---
 layout: page
-title: AT Planner
+title: Supporting clinicians in designing antidepressant tapering plans
 description: Examining how we can help medical providers design effective tapering schedules for psychiatric drugs.
 img: assets/img/atplan.png
 importance: 2

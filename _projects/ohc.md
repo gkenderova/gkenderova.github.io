@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Tapering Antidepressants
+title: How online communities support people discontinuing antidepressants
 description: Understanding how people tapering antidepressants use online help communities to find and provide support.
 img: assets/img/ohc.jpeg
 importance: 3
