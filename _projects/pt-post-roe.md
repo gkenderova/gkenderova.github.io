@@ -6,6 +6,9 @@ img: assets/img/roepic.jpg
 importance: 1
 category: work
 related_publications: false
+venue: ACM Transactions on Computing for Healthcare · 2026
+order_date: 2026-10
+links: [{name: Paper, url: "https://doi.org/10.1145/3788682"}]
 ---
 <h3>The Context</h3>
 

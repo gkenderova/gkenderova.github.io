@@ -5,6 +5,9 @@ description: Examining how we can help medical providers design effective taperi
 img: assets/img/atplan.png
 importance: 2
 category: work
+venue: CHI · 2022
+order_date: 2022-04
+links: [{name: Paper, url: "https://doi.org/10.1145/3491102.3502206"}, {name: Web app, url: "https://pielab-uci.github.io/antidepressant-tapering/#/"}]
 ---
 This is the second part of a research project with advisors [Alexandra Papoutsaki](https://cs.pomona.edu/~apapoutsaki/) (Pomona College) and [Daniel Epstein](https://depstein.net/) (University of California, Irvine) on tapering antidepressants. This part focuses on designing and developing a platform to assist providers with creating and sharing tapering schedules with their patients.
 

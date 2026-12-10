@@ -5,6 +5,9 @@ description: Understanding how people tapering antidepressants use online help c
 img: assets/img/ohc.jpeg
 importance: 3
 category: work
+venue: CSCW · 2021
+order_date: 2021-10
+links: [{name: Paper, url: "https://doi.org/10.1145/3479564"}, {name: Talk, url: "https://www.youtube.com/watch?v=e-nOYW7felM"}]
 ---
 This is the first part of a research project with advisors [Alexandra Papoutsaki](https://cs.pomona.edu/~apapoutsaki/) (Pomona College) and [Daniel Epstein](https://depstein.net/) (University of California, Irvine) on tapering antidepressants. This part focuses on an online health community assisting people with discontinuing psychiatric medications.
 

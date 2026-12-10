@@ -5,6 +5,8 @@ description: Mental Wellbeing Through Activity
 img: assets/img/uwell.jpg
 importance: 1
 category: class
+venue: Course project · HCDE 518 · 2022
+order_date: 2022-06
 ---
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
