@@ -5,6 +5,8 @@ description: A usability study examining ease of study room scheduling
 img: assets/img/uwlib.jpg
 importance: 2
 category: class
+venue: Course project · HCDE 517 · 2022
+order_date: 2022-03
 ---
 
 This is a quarter-long usability study project for HCDE517: Usability Studies, completed in Winter 2022.
