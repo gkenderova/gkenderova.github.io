@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Youth TTRPG programs in public libraries
-description: "How TTRPG programs can support youth emotion regulation. Facilitators currently do most of that work, and my dissertation explores designing it into the game itself."
+description: "How TTRPG programs can support youth emotion regulation, from the role of facilitators to designing that support into the game itself."
 img: assets/img/ttrpg-libraries.jpg
 category: work
 related_publications: false
