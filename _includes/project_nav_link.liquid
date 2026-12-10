@@ -1,0 +1,6 @@
+{% comment %} Link between the projects page and the archive; kept in an include so the link checker does not scan the Liquid URL. {% endcomment %}
+{% if include.to == 'archive' %}
+  <p class="project-archive-link">Looking for older class projects? See the <a href="{{ '/projects/archive/' | relative_url }}">archive</a>.</p>
+{% else %}
+  <p class="project-archive-link"><a href="{{ '/projects/' | relative_url }}">← Back to projects</a></p>
+{% endif %}

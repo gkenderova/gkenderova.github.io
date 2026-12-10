@@ -14,4 +14,4 @@ nav_order: 3
 {% endfor %}
 </div>
 
-<p class="project-archive-link">Looking for older class projects? See the <a href="{{ '/projects/archive/' | relative_url }}">archive</a>.</p>
+{% include project_nav_link.liquid to='archive' %}

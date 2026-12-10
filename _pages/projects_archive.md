@@ -13,4 +13,4 @@ nav: false
 {% endfor %}
 </div>
 
-<p class="project-archive-link"><a href="{{ '/projects/' | relative_url }}">← Back to projects</a></p>
+{% include project_nav_link.liquid to='projects' %}
