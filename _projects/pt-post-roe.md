@@ -1,6 +1,6 @@
 ---
 layout: page
-title: How people navigated period tracking after the overturn of Roe v. Wade
+title: Impact of the overturn of Roe v. Wade on period tracking
 description: Understanding privacy concerns of users of period tracking apps post-Roe.
 img: assets/img/roepic.jpg
 importance: 1
