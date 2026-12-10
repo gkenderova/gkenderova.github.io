@@ -2,6 +2,7 @@
 layout: page
 title: Sharing a smart home
 description: A diary study of how households share control of smart devices, and where single-owner design assumptions break down.
+img: assets/img/smart-home.jpg
 category: work
 related_publications: false
 venue: Nielsen Norman Group · 2025–2026
