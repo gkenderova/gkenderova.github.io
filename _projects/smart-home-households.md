@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Sharing a smart home
+title: How households navigate sharing smart home devices
 description: A diary study of how households share control of smart devices, and where single-owner design assumptions break down.
 img: assets/img/smart-home.jpg
 category: work
