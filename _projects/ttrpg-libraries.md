@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Youth TTRPG programs in public libraries
-description: Why the social-emotional benefits of library D&D programs depend on people, not on the game, and what that means for design.
+description: "How TTRPG programs can support youth emotion regulation. Facilitators currently do most of that work, and my dissertation explores designing it into the game itself."
 img: assets/img/ttrpg-libraries.jpg
 category: work
 related_publications: false

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: How should AI customer service chatbots behave?
-description: A framework of five behavioral qualities for judging whether a site's AI chatbot behaves right for its context.
+description: "Built an internal framework of five behavioral qualities to evaluate AI customer service chatbots, then ran a usability study to capture users' impressions of the interactions."
 img: assets/img/ai-chatbots.jpg
 category: work
 related_publications: false
