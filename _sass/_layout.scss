@@ -108,3 +108,17 @@ span.project-title { display: block; }
   .project-row { flex-direction: column; gap: 0.75rem; }
   .project-thumb { flex-basis: auto; width: 100%; height: auto; aspect-ratio: 1.91; }
 }
+
+// Gallery variant
+.project-list.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem 1.5rem;
+  .project-row { flex-direction: column; gap: 0.75rem; padding: 0; border-bottom: none; }
+  .project-thumb { flex: none; width: 100%; height: auto; aspect-ratio: 1.91; }
+  .project-title { font-size: 1.05rem; }
+  .project-venue { font-size: 0.72rem; }
+  .project-desc { font-size: 0.88rem; }
+}
+@media (max-width: 768px) { .project-list.gallery { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 576px) { .project-list.gallery { grid-template-columns: 1fr; } }
