@@ -125,5 +125,5 @@ span.project-title { display: block; }
 
 // Case study pages
 .case-meta { font-size: 0.95rem; color: var(--global-text-color-light); border-left: 3px solid var(--global-theme-color); padding-left: 1rem; margin: 1rem 0 2rem; b { color: var(--global-text-color); } }
-.case-table { --bs-table-color: var(--global-text-color); --bs-table-bg: transparent; color: var(--global-text-color); font-size: 0.88rem; margin-bottom: 0.25rem; th, td { color: var(--global-text-color); background-color: transparent; border-color: var(--global-divider-color); } th { white-space: normal; vertical-align: top; } }
+.case-table { --bs-table-color: var(--global-text-color); --bs-table-bg: transparent; color: var(--global-text-color); font-size: 0.88rem; margin-bottom: 0.25rem; th, td { color: var(--global-text-color); background-color: transparent; border-color: var(--global-divider-color); } thead th { white-space: normal; vertical-align: top; } }
 .case-diagram { margin: 2rem 0 0.5rem; }
