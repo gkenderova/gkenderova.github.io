@@ -17,7 +17,7 @@ links: [{name: Article series, url: "https://www.nngroup.com/articles/dimensions
 
 ### TL;DR
 
-Teams shipping AI customer service bots have no shared way to say whether a bot behaves *well*. I built a behavioral framework with an anchored rubric and test prompts, and used it to audit live chatbots. I then used the audit to choose bots and design tasks for a moderated usability study (9 participants, 8 chatbots), which showed how those behaviors played out for real users. The central idea is that these qualities are **settings to tune, not scores to maximize**. The work became a four-article NN/g series and is going into NN/g's courses on designing AI experiences.
+Teams shipping AI customer service bots have no shared way to say whether a bot behaves *well*. I built a behavioral framework with an anchored rubric and test prompts, and used it to audit live chatbots. I then used the audit to choose bots for a moderated usability study (9 participants, 8 chatbots), which showed how those behaviors played out for real users. The central idea is that these qualities are **settings to tune, not scores to maximize**. The work became a four-article NN/g series and is going into NN/g's courses on designing AI experiences.
 
 ### The problem
 
@@ -79,7 +79,7 @@ Companies are replacing support flows with AI chatbots, but practitioners have n
 
 **3. Used the audit to design the usability study.**
 
-- **Bot and task selection:** I chose 8 chatbots that covered a range of behaviors in the audit, including Amazon's Rufus, Ask Turo, Home Depot's Magic Apron and Williams Sonoma's Olive, and wrote tasks that would surface specific qualities.
+- **Bot selection:** I chose 8 chatbots that scored differently in the audit, including Amazon's Rufus, Ask Turo, Home Depot's Magic Apron and Williams Sonoma's Olive. Participants did realistic tasks rather than tasks built to test a single quality, and we watched how they responded, if at all, to each bot's traits.
 - **Recruitment:** I ran recruitment, selected participants for the study (balancing familiarity with AI tools and chatbots), and created a recruitment matrix to track participant interests and assign bots and tasks accordingly.
 - **Sessions:** 9 participants, 60 minutes each, each using 2–3 chatbots on sites relevant to their own interests and goals.
 - **Keeping conversations natural:** Participants saw only the scenario. Facilitators held separate backup prompts, so the conversations didn't follow a script.
