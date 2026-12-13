@@ -37,7 +37,7 @@ Companies are replacing support flows with AI chatbots, but practitioners have n
 
 <div class="table-responsive" markdown="1">
 
-| Chatbot | Emotional responsiveness | Flexibility | Proactivity | Handoff willingness | Transparency |
+| Chatbot | Emotional<br>responsiveness | Flexibility | Proactivity | Handoff<br>willingness | Transparency |
 | --- | --- | --- | --- | --- | --- |
 | Amazon's Rufus | High | High | High | High | Medium |
 | Home Depot's Magic Apron | High | Medium | High | Medium | Medium |
