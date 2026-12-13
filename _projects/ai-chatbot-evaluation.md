@@ -82,7 +82,6 @@ Companies are replacing support flows with AI chatbots, but practitioners have n
 - **Bot selection:** I chose 8 chatbots that scored differently in the audit, including Amazon's Rufus, Ask Turo, Home Depot's Magic Apron and Williams Sonoma's Olive. Participants did realistic tasks rather than tasks built to test a single quality, and we watched how they responded, if at all, to each bot's traits.
 - **Recruitment:** I ran recruitment, selected participants for the study (balancing familiarity with AI tools and chatbots), and created a recruitment matrix to track participant interests and assign bots and tasks accordingly.
 - **Sessions:** 9 participants, 60 minutes each, each using 2–3 chatbots on sites relevant to their own interests and goals.
-- **Keeping conversations natural:** Participants saw only the scenario. Facilitators held separate backup prompts, so the conversations didn't follow a script.
 
 **4. Analyzed and revised.** I coded sessions for users' impressions of and interactions with each bot, and compared what users experienced with how the bot had scored in the audit. The framework went from the initial six dimensions to [the five published ones](https://www.nngroup.com/articles/dimensions-of-ai-chatbots/), and response length got its own article.
 
