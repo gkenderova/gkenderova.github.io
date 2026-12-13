@@ -122,3 +122,8 @@ span.project-title { display: block; }
 }
 @media (max-width: 768px) { .project-list.gallery { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 576px) { .project-list.gallery { grid-template-columns: 1fr; } }
+
+// Case study pages
+.case-meta { font-size: 0.95rem; color: var(--global-text-color-light); border-left: 3px solid var(--global-theme-color); padding-left: 1rem; margin: 1rem 0 2rem; b { color: var(--global-text-color); } }
+.case-table { font-size: 0.88rem; margin-bottom: 0.25rem; th { white-space: normal; } }
+.case-diagram { margin: 2rem 0 0.5rem; }
