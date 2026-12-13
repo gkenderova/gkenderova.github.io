@@ -113,21 +113,21 @@ Companies are replacing support flows with AI chatbots, but practitioners have n
 <div class="row">
 <div class="col-sm mt-3 mt-md-0">
 {% include figure.liquid loading="lazy" path="assets/img/chatbots/hd-home-early2026.jpg" alt="Home Depot homepage during the study, with Magic Apron and Live Chat annotated" class="img-fluid rounded z-depth-1" zoomable=true %}
-<div class="caption">Homepage, during the study (early 2026): an unlabeled icon in the corner and a separate Live Chat tab competing with it (image source: NN/g).</div>
+<div class="caption"><u>Homepage, during the study (early 2026)</u>: an unlabeled icon in the corner and a separate Live Chat tab competing with it (image source: NN/g).</div>
 </div>
 <div class="col-sm mt-3 mt-md-0">
 {% include figure.liquid loading="lazy" path="assets/img/chatbots/hd-home-dec2026.jpg" alt="Home Depot homepage in December 2026 with Ask Magic Apron in the header" class="img-fluid rounded z-depth-1" zoomable=true %}
-<div class="caption">Homepage (December 2026): a labeled "Ask Magic Apron" button in the header, a labeled button in the corner, and no Live Chat tab.</div>
+<div class="caption"><u>Homepage (December 2026)</u>: a labeled "Ask Magic Apron" button in the header, a labeled button in the corner, and no Live Chat tab.</div>
 </div>
 </div>
 <div class="row">
 <div class="col-sm mt-3 mt-md-0">
 {% include figure.liquid loading="lazy" path="assets/img/chatbots/hd-product-early2026.jpg" alt="Magic Apron on a circular saw product page during the study, with generic suggestions" class="img-fluid rounded z-depth-1" zoomable=true %}
-<div class="caption">Product page, during the study (early 2026): a generic greeting and suggestions unrelated to the circular saw being viewed.</div>
+<div class="caption"><u>Product page, during the study (early 2026)</u>: a generic greeting and suggestions unrelated to the circular saw being viewed.</div>
 </div>
 <div class="col-sm mt-3 mt-md-0">
 {% include figure.liquid loading="lazy" path="assets/img/chatbots/hd-product-dec2026.jpg" alt="Magic Apron on a battery kit product page in December 2026, with product-specific suggestions" class="img-fluid rounded z-depth-1" zoomable=true %}
-<div class="caption">Product page (December 2026): the chat names the product and suggests questions about it.</div>
+<div class="caption"><u>Product page (December 2026)</u>: the chat names the product and suggests questions about it.</div>
 </div>
 </div>
 
