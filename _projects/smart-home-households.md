@@ -49,4 +49,4 @@ Smart home devices are designed as if one person owns and controls them, but mos
 
 ### Why it matters
 
-Many smart home products tend to assume and design for one owner. This study shows how to find where that assumption breaks in shared settings, and it gives teams concrete models (control types, user roles, value drivers) to design permissions and notifications around.
+Many smart home products tend to assume and design for one owner. This study shows how to find where that assumption breaks in shared settings, and it gives teams concrete models (control types, user roles, what users value about these devices) to design permissions and notifications around.
