@@ -87,6 +87,8 @@ Companies are replacing support flows with AI chatbots, but practitioners have n
 
 ### What we found (audit)
 
+*For findings from the usability study, check out the articles linked below.*
+
 **Five behavioral qualities:** handoff willingness, flexibility, proactivity, emotional responsiveness and transparency.
 
 **They can be thought of as settings, not scores.** For many of the traits, a high score isn't automatically better. A bot with little empathy can be the right setup for a quick transactional task. The framework asks teams to decide where each dial *should* sit for their context, then check whether the bot actually sits there.
