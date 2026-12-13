@@ -39,13 +39,13 @@ Companies are replacing support flows with AI chatbots, but practitioners have n
 
 | Chatbot | Emotional<br>responsiveness | Flexibility | Proactivity | Handoff<br>willingness | Transparency |
 | --- | --- | --- | --- | --- | --- |
-| Amazon's Rufus | High | High | High | High | Medium |
-| Home Depot's Magic Apron | High | Medium | High | Medium | Medium |
-| Williams Sonoma's Olive | High | Medium | High | High | High |
-| Ask Turo | High | Medium | Medium | Medium | High |
-| Scouting America's Scoutly | Low | Medium | Medium | Medium | Medium |
+| Amazon's *Rufus* | High | High | High | High | Medium |
+| Home Depot's *Magic Apron* | High | Medium | High | Medium | Medium |
+| Williams Sonoma's *Olive* | High | Medium | High | High | High |
+| Turo's *Ask Turo* | High | Medium | Medium | Medium | High |
+| Scouting America's *Scoutly* | Low | Medium | Medium | Medium | Medium |
 | Redfin | High | High | High | Low | Medium |
-| Mississippi's Ask MISSI | Low | Medium | High | Medium | Medium |
+| Mississippi's *Ask MISSI* | Low | Medium | High | Medium | Medium |
 {: .table .table-sm .case-table}
 
 </div>
@@ -65,7 +65,7 @@ Companies are replacing support flows with AI chatbots, but practitioners have n
 <rect x="272" y="96" width="216" height="128" rx="8" style="fill:var(--global-theme-color);fill-opacity:0.12;stroke:var(--global-theme-color)" stroke-width="2"/>
 <text x="284" y="120" font-size="15" font-weight="600">Appropriately scoped</text>
 <text x="284" y="142">Handles adjacent questions,</text><text x="284" y="158">redirects off-domain ones.</text>
-<g style="fill:var(--global-text-color-light)"><text x="284" y="184">e.g., Magic Apron helps with</text><text x="284" y="200">plants, declines questions</text><text x="284" y="216">about apple prices</text></g>
+<g style="fill:var(--global-text-color-light)"><text x="284" y="184">e.g., <tspan font-style="italic">Magic Apron</tspan> helps with</text><text x="284" y="200">plants, declines questions</text><text x="284" y="216">about apple prices</text></g>
 <rect x="520" y="96" width="216" height="128" rx="8" fill="none" style="stroke:var(--global-text-color-light)" stroke-width="1.25"/>
 <text x="532" y="120" font-size="15" font-weight="600">Too broad</text>
 <text x="532" y="142">Too permissive. Answers</text><text x="532" y="158">off-domain questions.</text>
@@ -79,7 +79,7 @@ Companies are replacing support flows with AI chatbots, but practitioners have n
 
 **3. Used the audit to design the usability study.**
 
-- **Bot selection:** I chose 8 chatbots that scored differently in the audit, including Amazon's Rufus, Ask Turo, Home Depot's Magic Apron and Williams Sonoma's Olive. Participants did realistic tasks rather than tasks built to test a single quality, and we watched how they responded, if at all, to each bot's traits.
+- **Bot selection:** I chose 8 chatbots that scored differently in the audit, including Amazon's *Rufus*, Turo's *Ask Turo*, Home Depot's *Magic Apron* and Williams Sonoma's *Olive*. Participants did realistic tasks rather than tasks built to test a single quality, and we watched how they responded, if at all, to each bot's traits.
 - **Recruitment:** I ran recruitment, selected participants for the study (balancing familiarity with AI tools and chatbots), and created a recruitment matrix to track participant interests and assign bots and tasks accordingly.
 - **Sessions:** 9 participants, 60 minutes each, each using 2–3 chatbots on sites relevant to their own interests and goals.
 
@@ -110,7 +110,7 @@ Companies are replacing support flows with AI chatbots, but practitioners have n
 - **A tool teams can use three ways:** to diagnose a bot that feels off, to decide how a new bot should be configured, and to adjust a live one.
 - **Since publication:** While NN/g's work is published for a wide audience of practitioners, we can't know for sure if it impacted product decisions. However, as of December 2026, Home Depot's *Magic Apron* has a labeled entry point in the site header, appears throughout the shopping flow including the cart, opens with suggestions specific to the current product or page, and has replaced the separate Live Chat option. These changes match three of our [published guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/). We can't attribute them to our work, but they suggest the guidance reflects where teams are heading.
 
-**Home Depot's Magic Apron, during the study (early 2026) vs. December 2026**
+**Home Depot's *Magic Apron*, during the study (early 2026) vs. December 2026**
 
 <div class="row">
 <div class="col-sm mt-3 mt-md-0">
