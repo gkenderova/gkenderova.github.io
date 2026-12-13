@@ -31,7 +31,7 @@ Smart home devices are designed as if one person owns and controls them, but mos
 
 ### What we found
 
-**Four kinds of device control,** based on where a device sits and who can use it: *personal/private*, *shared devices*, and *restricted devices*.
+**Three kinds of device control,** based on where a device sits and who can use it: *personal/private*, *shared devices*, and *restricted devices*.
 
 **Restricted devices in shared spaces cause the most friction.** People are affected by these devices and can physically reach them, but aren't allowed to control them. One participant's son had to phone his mother so she could unlock the smart front door for him.
 
