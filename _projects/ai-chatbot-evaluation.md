@@ -87,8 +87,6 @@ Companies are replacing support flows with AI chatbots, but practitioners have n
 
 ### What we found (audit)
 
-*For findings from the usability study, check out the articles linked below.*
-
 **Five behavioral qualities:** handoff willingness, flexibility, proactivity, emotional responsiveness and transparency.
 
 **They can be thought of as settings, not scores.** For many of the traits, a high score isn't automatically better. A bot with little empathy can be the right setup for a quick transactional task. The framework asks teams to decide where each dial *should* sit for their context, then check whether the bot actually sits there.
@@ -98,6 +96,8 @@ Companies are replacing support flows with AI chatbots, but practitioners have n
 **A failure mode: proactivity outrunning capability.** Some bots offered help they couldn't deliver. Williams Sonoma's *Olive* asked for a ZIP code as if it could check stock, then admitted it couldn't.
 
 **Narrow scope can be a choice, not a gap.** Bots fall on a spectrum from *too narrow* to *appropriately scoped* to *too broad*. Home Depot's *Magic Apron* answered plant-care questions but declined an off-topic question about apple prices, which is the right call for its context.
+
+*For findings from the usability study, check out the articles linked below.*
 
 ### What came out of it
 
